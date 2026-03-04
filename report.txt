@@ -1,0 +1,16 @@
+ID        Name                Average   Grade   GPA
+S001      Jordan Smith        90.00     A       4.00
+S002      Aaliyah Johnson     78.00     C       2.00
+S003      Marcus Lee          92.33     A       4.00
+S004      Sofia Martinez      67.33     D       1.00
+S005      DeShawn Brown       82.33     B       3.00
+S006      Emily Nguyen        96.67     A       4.00
+S007      Carlos Rivera       60.00     D       1.00
+
+Summary Statistics
+--------------------
+Class Mean Score: 80.95
+Class Mean GPA: 2.71
+Max Average: 96.67
+Min Average: 60.00
+Grade Distribution: A:3, B:1, C:1, D:2, F:0
