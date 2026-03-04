@@ -15,4 +15,4 @@ report.txt: A neatly aligned table containing:
 - Min/Max averages
 - Full grade distribution count
 ### Design Assumptions
-This program uses arrays to manage student records.
+This program uses arrays to manage student records.# Project-Student-Records-Analyzer-C-
